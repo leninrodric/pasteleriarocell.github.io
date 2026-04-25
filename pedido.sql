@@ -3,9 +3,9 @@
 -- https://www.phpmyadmin.net/
 --
 -- Servidor: 127.0.0.1
--- Tiempo de generación: 13-04-2026 a las 20:22:30
--- Versión del servidor: 10.4.28-MariaDB
--- Versión de PHP: 8.2.4
+-- Tiempo de generación: 24-04-2026 a las 23:31:24
+-- Versión del servidor: 10.4.32-MariaDB
+-- Versión de PHP: 8.2.12
 
 SET SQL_MODE = "NO_AUTO_VALUE_ON_ZERO";
 START TRANSACTION;
@@ -18,7 +18,7 @@ SET time_zone = "+00:00";
 /*!40101 SET NAMES utf8mb4 */;
 
 --
--- Base de datos: `pasteleria`
+-- Base de datos: `pedido`
 --
 
 -- --------------------------------------------------------
@@ -30,6 +30,8 @@ SET time_zone = "+00:00";
 CREATE TABLE `pedido` (
   `producto` tinytext DEFAULT NULL,
   `cliente` tinytext DEFAULT NULL,
+  `email` tinytext NOT NULL,
+  `cantidad` tinytext NOT NULL,
   `numero` tinytext DEFAULT NULL,
   `dedicacion` tinytext DEFAULT NULL
 ) ENGINE=InnoDB DEFAULT CHARSET=latin1 COLLATE=latin1_swedish_ci;
@@ -38,9 +40,11 @@ CREATE TABLE `pedido` (
 -- Volcado de datos para la tabla `pedido`
 --
 
-INSERT INTO `pedido` (`producto`, `cliente`, `numero`, `dedicacion`) VALUES
-('pastel de chocolate', 'Lenin Cruz Rodriguez', '2284456577', 'Super rico ala de volar'),
-('pastel basico', 'victoria', '2288558112', 'Muchas felicidades');
+INSERT INTO `pedido` (`producto`, `cliente`, `email`, `cantidad`, `numero`, `dedicacion`) VALUES
+('pastel de chocolate', 'Lenin Cruz Rodriguez', '', '', '2284456577', 'Super rico ala de volar'),
+('pastel basico', 'victoria', '', '', '2288558112', 'Muchas felicidades'),
+('Pastel de chocolate', 'carmen', 'leninrodri099@gmail.com', '7', '2284456577', 'hola gente'),
+('Pastel de chocolate', 'carmen', 'leninrodri099@gmail.com', '1', '1234567891', 'hola');
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
