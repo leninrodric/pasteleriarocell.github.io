@@ -1,0 +1,93 @@
+body{
+    line-height: 1.6;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #FFDAB3;
+}
+
+h1{
+    color: #2c3e50; /*Azul oxcuro*/
+    margin-bottom: 5px;
+    text-transform: uppercase; /*todo en mayuscula*/
+    letter-spacing: 2px; /*Espacio entre las letras*/
+}
+.tit{
+    text-align: justify;
+    border-left: 7px solid #00d1b2;
+    padding-left: 15px;
+    margin-bottom: 30px;
+}
+
+.inic{
+    text-align: justify;
+}
+nav a{
+    text-decoration: none; /*quita el subrrayado predeterminado*/
+    color: #2c2e50;
+    padding: 5px 15px;
+    font-weight: bold;
+    transition: color 0.3s ease;/*Trnascicion suave para el cambio de color*/   
+}
+nav a:
+    hover{/*efecto al pasar el mouse por los enlaces*/
+        color: 3498db;
+}
+/*estructura de cajas de contenido y datos*/
+section{
+    background: #F9DFDF; 
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 8px; /*bordes redondeados*/
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1); /*Sombra suave para dar profundidad*/  
+}
+.tble2{
+    border-collapse: collapse; /*une los border de las celdas*/
+    margin-top: 10px;
+}
+
+input[type="text"], select, textarea{
+   width:80%;
+   padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+input[type="submit"]{
+    background-color: #d81b60;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+input[type="submit"]:hover{
+    background-color: #ad1457;
+}
+footer{
+    background: #E491C9;
+    color: white;
+    text-align: center;
+    padding: 40px, 20px;
+    margin-top: 50px;
+}
+.len{
+    background: #F9DFDF; 
+    max-width: 550px;
+    /*padding: 20px;
+    margin-bottom: 20px;*/
+}
+.btn-enviar{
+   background-color: #d81b60;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s; 
+}
+
+
